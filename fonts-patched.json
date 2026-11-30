@@ -62,7 +62,7 @@
 		"bold": "Bold/DejaVuSansMNerdFontMono-Bold.ttf",
 		"regular": "Regular/DejaVuSansMNerdFontMono-Regular.ttf",
 		"italic": "Italic/DejaVuSansMNerdFontMono-Oblique.ttf",
-		"bold-italic": "Bold-Italic/DejaVuSansMNerdFontMono-BoldOblique.ttf"
+		"bold_italic": "Bold-Italic/DejaVuSansMNerdFontMono-BoldOblique.ttf"
 	},
 	"DroidSansMono": {
 		"name": "Droid Sans Mono",

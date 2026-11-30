@@ -35,7 +35,7 @@
 		"regular": "Regular/VeraMono.ttf",
 		"italic": "Italic/VeraMono-Italic.ttf",
 		"bold": "Bold/VeraMono-Bold.ttf",
-		"bold-italic": "Bold-Italic/VeraMono-Bold-Italic.ttf"
+		"bold_italic": "Bold-Italic/VeraMono-Bold-Italic.ttf"
 	},
 	"CascadiaCode": {
 		"name": "Cascadia Code",
@@ -71,7 +71,7 @@
 		"regular": "Regular/DejaVuSansMono.ttf",
 		"italic": "Italic/DejaVuSansMono-Oblique.ttf",
 		"bold": "Bold/DejaVuSansMono-Bold.ttf",
-		"bold-italic": "Bold-Italic/DejaVuSansMono-BoldOblique.ttf"
+		"bold_italic": "Bold-Italic/DejaVuSansMono-BoldOblique.ttf"
 	},
 	"EnvyCodeR": {
 		"name": "Envy Code R",
@@ -112,7 +112,7 @@
 		"name": "Hasklig",
 		"bold": "Bold/Hasklig-Bold.otf",
 		"regular": "Regular/Hasklig-Regular.otf",
-		"bold-italic": "Bold-Italic/Hasklig-BoldIt.otf"
+		"bold_italic": "Bold-Italic/Hasklig-BoldIt.otf"
 	},
 	"HeavyData": {
 		"name": "Heavy Data",
@@ -153,22 +153,22 @@
 		"name": "Intel One Mono",
 		"italic": "IntelOneMono-Italic.ttf",
 		"bold": "IntelOneMono-Bold.ttf",
-		"bold-italic": "IntelOneMono-BoldItalic.ttf",
-		"regular": "IntelOneMono-Regular.ttf"
+		"regular": "IntelOneMono-Regular.ttf",
+		"bold_italic": "IntelOneMono-BoldItalic.ttf"
 	},
 	"Iosevka": {
 		"name": "Iosevka",
 		"italic": "Iosevka-Italic.ttf",
 		"bold": "Iosevka-Bold.ttf",
-		"bold-italic": "Iosevka-BoldItalic.ttf",
-		"regular": "Iosevka-Regular.ttf"
+		"regular": "Iosevka-Regular.ttf",
+		"bold_italic": "Iosevka-BoldItalic.ttf"
 	},
 	"IosevkaTerm": {
 		"name": "Iosevka Term",
 		"italic": "IosevkaTerm-Italic.ttf",
 		"bold": "IosevkaTerm-Bold.ttf",
-		"bold-italic": "IosevkaTerm-BoldItalic.ttf",
-		"regular": "IosevkaTerm-Regular.ttf"
+		"regular": "IosevkaTerm-Regular.ttf",
+		"bold_italic": "IosevkaTerm-BoldItalic.ttf"
 	},
 	"JetBrainsMono": {
 		"name": "Jet Brains Mono",
@@ -263,7 +263,7 @@
 		"bold": "SourceCodePro-Bold.ttf",
 		"regular": "SourceCodePro-Regular.ttf",
 		"italic": "SourceCodePro-It.ttf",
-		"bold-italic": "SourceCodePro-BoldIt.ttf"
+		"bold_italic": "SourceCodePro-BoldIt.ttf"
 	},
 	"SpaceMono": {
 		"name": "Space Mono",
